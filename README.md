@@ -54,6 +54,7 @@ If you're new to Spring, start with watching the [What is Spring?](https://www.y
 
 ## Educational GitHub Projects
 
+* [Spring Security OAuth2 Login Example](https://github.com/mockatoo/examples/tree/main/spring-security-spring-boot), Mockatoo - Spring Boot app that signs in with eight OAuth providers through Spring Security's OAuth2 client, with Playwright sign-in tests that run in CI against a hosted mock provider.
 * [Cloud Native Workshop](https://github.com/joshlong/cloud-native-workshop), Josh Long - Workshop materials about Spring Boot, Spring Cloud and Cloud Foundry.
 * [Getting started with Spring Cloud](https://github.com/TYsewyn/Getting-Started-with-Spring-Cloud), Tim Ysewyn - Workshop materials about Spring Boot, Spring Cloud and Kubernetes.
 * [Sample Credit Card Application with Spring Cloud ecosystem](https://github.com/OlgaMaciaszek/spring-cloud-netflix-demo), Olga Maciaszek-Sharma - Demo project showcasing the new Spring Cloud stack, after the Netflix stack deprecation.
